@@ -56,7 +56,7 @@ export const jobs: Job[] = [
         title: 'Product R&D',
         logo: qquoteLogo,
         color: '#f7a94f',
-        values: [8, 4, 4, 3, 5, 8],
+        values: [8, 6, 4, 3, 5, 8],
     },
     {
         id: 'tkms',
